@@ -1,6 +1,6 @@
 <p align="center"><picture align="center"><img align="center" src = "img/helloGithub.gif" width = 250px></picture></p>
 <h1 align="center">Hi 👋, I'm Mustapha Elfersioui</h1>
-<h3 align="center">Passionate IT Student | Exploring the Boundless World of Technology</h3>
+<h3 align="center">Passionate IT Software Engineer | Exploring the Boundless World of Technology</h3>
 <p align="center"> <![](https://komarev.com/ghpvc/?username=BL4KCY)/> </p>
 
 <table align="center">
