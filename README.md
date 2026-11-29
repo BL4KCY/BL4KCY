@@ -29,7 +29,7 @@
 
 ---
 
-### 42 School Projects common core i had done ✅
+### 42 School Common Core Projects i had done ✅
 <div align="center">
 
 <a href="https://github.com/BL4KCY/libft">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/libftn.png)</a>
