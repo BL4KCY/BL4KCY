@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **web Devlopment && devops**
 
-- 🧑‍🎓 I’m an IT Student at **1337 (42 Network)**
+- 🧑‍🎓 I’m an IT Software Engineer and Student at **1337 (42 Network)**
 
 #- 💬 Ask me about **Docker | OOP | Microservices**
 
