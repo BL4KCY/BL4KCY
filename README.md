@@ -1,105 +1,64 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Mustapha%20Elfersioui&fontSize=48&fontColor=ffffff&fontAlignY=38" alt="Mustapha Elfersioui" />
+<img width="100%" src="img/header.svg" alt="Mustapha Elfersioui, DevOps and Back-end Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&lines=DevOps+%26+Back-end+Developer;Kubernetes+%C2%B7+Docker+%C2%B7+CI%2FCD;Prometheus+%C2%B7+Grafana+%C2%B7+ELK+Stack;Everything+in+Linux+is+a+file" alt="DevOps and Back-end Developer" />
-
-<a href="https://www.linkedin.com/in/mustaphaelfersioui/"><img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://github.com/BL4KCY?tab=followers"><img src="https://img.shields.io/github/followers/BL4KCY?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1a1b27&color=7aa2f7" alt="GitHub followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=BL4KCY&style=for-the-badge&color=bb9af7&label=Profile+views" alt="Profile views" />
+<a href="https://www.linkedin.com/in/mustaphaelfersioui/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square" alt="LinkedIn" /></a>
+<a href="https://stackoverflow.com/users/21909651/bl4kcy"><img src="https://img.shields.io/badge/Stack_Overflow-0d1117?style=flat-square&logo=stackoverflow&logoColor=3fb950" alt="Stack Overflow" /></a>
+<a href="https://www.buymeacoffee.com/bl4kcy"><img src="https://img.shields.io/badge/Buy_me_a_coffee-0d1117?style=flat-square&logo=buymeacoffee&logoColor=3fb950" alt="Buy me a coffee" /></a>
 
 </div>
 
-## 👋 About me
+## `~/about`
 
 <table>
 <tr>
-<td width="55%" valign="middle">
+<td width="50%" valign="middle">
 
-- 🚀 I build **back-end services** and the **infrastructure** that runs them
-- 🎓 Software engineering student at **1337 (42 Network)**
-- 🔭 Currently building [**Muslim Room**](https://github.com/BL4KCY/muslim-room)
-- 🌱 Learning **Kubernetes, GitOps and CI/CD**
-- 💬 Ask me about **Docker, monitoring and microservices**
-- ⚡ Fun fact: **everything in Linux is a file**
+I'm Mustapha, a software engineering student at **1337 (42 Network)**. I started with C, writing a shell and a web server. Now I build back-end services and the infrastructure that runs them.
+
+- **Now:** lead contributor to [Muslim Room](https://github.com/BL4KCY/muslim-room), a team project for listening to the Quran together
+- **On ft_transcendence:** managed a team of five and built its Docker, ELK and Prometheus/Grafana setup
+- **Learning:** Kubernetes, Argo CD and CI/CD
+- **Ask me about:** Docker, logging and monitoring
 
 </td>
-<td width="45%" align="center">
-<img src="img/devman.gif" width="330" alt="Developer at work" />
+<td width="50%" align="center">
+<img src="img/about.svg" width="420" alt="My path as a git log, newest first: Muslim Room, Kubernetes, monitoring, Docker, C and C++" />
 </td>
 </tr>
 </table>
 
-## 🌟 Featured projects
+## `~/projects`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | What it does | Stack |
+|:---|:---|:---|
+| [**muslim-room**](https://github.com/BL4KCY/muslim-room) | Live rooms where people vote for the next Quran recitation, plus shared playlists. Android app, website and API. | `FastAPI` `Next.js` `React Native` `PostgreSQL` `Redis` |
+| [**ft_transcendence**](https://github.com/Aziz018/ft_transcendence) | Real-time multiplayer Pong with chat and 2FA. Team of five; I was project manager and DevOps. | `TypeScript` `Fastify` `React` `Prisma` `Docker` |
+| [**ELK-Stack**](https://github.com/BL4KCY/ELK-Stack) | Log pipeline with SSL setup, index lifecycle policies and ready-made dashboards. | `Elasticsearch` `Logstash` `Kibana` `Filebeat` |
+| [**PrometheusGrafana**](https://github.com/BL4KCY/PrometheusGrafana) | Metrics, alert rules and provisioned dashboards. | `Prometheus` `Grafana` `Alertmanager` |
+| [**inception**](https://github.com/BL4KCY/inception) | Multi-service stack, with each service built from its own Dockerfile. | `Docker Compose` `MariaDB` `WordPress` `Redis` |
+| [**IoT**](https://github.com/BL4KCY/IoT) | Introduction to Kubernetes on virtual machines. | `K3s` `Vagrant` |
 
-### 🌙 [Muslim Room](https://github.com/BL4KCY/muslim-room)
+## `~/skills`
 
-Listen to the Quran together: live rooms where people vote for the next recitation, plus shared playlists. Android app, website and API.
+```yaml
+devops:     [Docker, Kubernetes, GitHub Actions, Nginx, Vagrant, Linux, Git]
+monitoring: [Prometheus, Grafana, Elasticsearch, Logstash, Kibana]
+backend:    [Python, FastAPI, TypeScript, Node.js, PostgreSQL, Redis]
+frontend:   [React, Next.js, Tailwind CSS, JavaScript, HTML, CSS]
+systems:    [C, C++, Bash]
+```
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,react,ts,postgres,redis,docker" height="32" alt="Python, FastAPI, Next.js, React, TypeScript, PostgreSQL, Redis, Docker" />
-
-</td>
-<td width="50%" valign="top">
-
-### 🏓 [ft_transcendence](https://github.com/Aziz018/ft_transcendence)
-
-Real-time multiplayer Pong with chat and 2FA, built by a team of five. I was **project manager and DevOps**: infrastructure, Docker and monitoring.
-
-<img src="https://skillicons.dev/icons?i=ts,react,vite,prisma,docker,grafana" height="32" alt="TypeScript, React, Vite, Prisma, Docker, Grafana" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Monitoring
-
-- [**ELK-Stack**](https://github.com/BL4KCY/ELK-Stack): log pipeline with Filebeat, SSL setup, index lifecycle policies and ready-made dashboards
-- [**PrometheusGrafana**](https://github.com/BL4KCY/PrometheusGrafana): metrics, alert rules, Alertmanager and provisioned dashboards
-
-<img src="https://skillicons.dev/icons?i=elasticsearch,prometheus,grafana,nginx,docker,bash" height="32" alt="Elasticsearch, Prometheus, Grafana, Nginx, Docker, Bash" />
-
-</td>
-<td width="50%" valign="top">
-
-### 🏗️ Infrastructure
-
-- [**Inception**](https://github.com/BL4KCY/inception): multi-service Docker Compose stack, with each service built from its own Dockerfile
-- [**IoT**](https://github.com/BL4KCY/IoT): introduction to Kubernetes on Vagrant machines
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,redis,bash,linux" height="32" alt="Docker, Kubernetes, Redis, Bash, Linux" />
-
-</td>
-</tr>
-</table>
-
-## 🛠️ Skills
+## `~/stats`
 
 <div align="center">
 
-| Area | Tools |
-|:---|:---|
-| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,prometheus,grafana,elasticsearch,nginx,githubactions,linux,git" alt="Docker, Kubernetes, Prometheus, Grafana, Elasticsearch, Nginx, GitHub Actions, Linux, Git" /> |
-| **Back-end** | <img src="https://skillicons.dev/icons?i=python,fastapi,ts,nodejs,postgres,redis" alt="Python, FastAPI, TypeScript, Node.js, PostgreSQL, Redis" /> |
-| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,html,css" alt="React, Next.js, Tailwind CSS, JavaScript, HTML, CSS" /> |
-| **Systems** | <img src="https://skillicons.dev/icons?i=c,cpp,bash" alt="C, C++, Bash" /> |
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=BL4KCY&show_icons=true&bg_color=0d1117&title_color=3fb950&text_color=e6edf3&icon_color=58a6ff&border_color=30363d" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BL4KCY&layout=compact&langs_count=8&bg_color=0d1117&title_color=3fb950&text_color=e6edf3&icon_color=58a6ff&border_color=30363d" alt="Most used languages" />
 
-</div>
+<img src="https://streak-stats.demolab.com?user=BL4KCY&background=0d1117&border=30363d&stroke=30363d&ring=3fb950&fire=3fb950&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=3fb950&sideLabels=8b949e&dates=8b949e" alt="Contribution streak" />
 
-## 📈 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BL4KCY&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BL4KCY&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=BL4KCY&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BL4KCY&theme=tokyonight" alt="Contributions over the last year" />
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BL4KCY&theme=github_dark" alt="Contributions over the last year" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BL4KCY/BL4KCY/output/snake-dark.svg" />
@@ -108,7 +67,7 @@ Real-time multiplayer Pong with chat and 2FA, built by a team of five. I was **p
 
 </div>
 
-## 🎓 42 School projects
+## `~/42`
 
 <details>
 <summary><b>Show all 15 common core projects</b></summary>
@@ -133,15 +92,3 @@ Real-time multiplayer Pong with chat and 2FA, built by a team of five. I was **p
 
 </div>
 </details>
-
-## 🤝 Connect with me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/mustaphaelfersioui/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>
-<a href="https://stackoverflow.com/users/21909651/bl4kcy"><img src="https://skillicons.dev/icons?i=stackoverflow" height="48" alt="Stack Overflow" /></a>
-<a href="https://www.buymeacoffee.com/bl4kcy"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="48" alt="Buy Me a Coffee" /></a>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=110&section=footer" alt="" />
-
-</div>
