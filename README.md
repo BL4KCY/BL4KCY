@@ -1,91 +1,147 @@
-<p align="center"><picture align="center"><img align="center" src = "img/helloGithub.gif" width = 250px></picture></p>
-<h1 align="center">Hi 👋, I'm Mustapha Elfersioui</h1>
-<h3 align="center">Passionate IT Software Engineer | Exploring the Boundless World of Technology</h3>
-<p align="center"> <![](https://komarev.com/ghpvc/?username=BL4KCY)/> </p>
-
-<table align="center">
-<tr border="none">
-<td width="50%" align="left">
-
-- 🌱 I’m currently learning **web Devlopment && devops**
-
-- 🧑‍🎓 I’m an IT Software Engineer and Student at **1337 (42 Network)**
-
-#- 💬 Ask me about **Docker | OOP | Microservices**
-
-- 📫 How to reach me **[@mustaphaelfersioui](https://www.linkedin.com/in/mustaphaelfersioui/)**
-
-- ⚡ Fun fact **everythig in Linux is a file**
-
-</td>
-<td width="50%" align="center">
-
-  <img align="center" alt="Coding" width="350" height="300" src="img/devman.gif">
-
-
-  </td>
-</tr>
-</table>
-
----
-
-### 42 School Common Core Projects i had done ✅
 <div align="center">
 
-<a href="https://github.com/BL4KCY/libft">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/libftn.png)</a>
-<a href="https://github.com/BL4KCY/Get_Next_Line">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/get_next_linem.png)</a>
-<a href="https://github.com/BL4KCY/Net_Practice">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/netpracticem.png)</a>
-<a href="https://github.com/BL4KCY/so_long">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/so_longm.png)</a>
-<a href="https://github.com/BL4KCY/philosophers">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/philosopherse.png)</a>
-<a href="https://github.com/BL4KCY/pipex">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/pipexe.png)</a>
-<a href="https://github.com/BL4KCY/minishell">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/minishelln.png)</a>
-<a href="https://github.com/BL4KCY/Cplusplus_Modules">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/cppm.png)</a>
-<a href="https://github.com/BL4KCY/push_swap">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/push_swapm.png)</a>
-<a href="https://github.com/BL4KCY/born2beroot">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/born2berootn.png)</a>
-<a href="https://github.com/BL4KCY/ft_printf">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/ft_printfe.png)</a>
-<a href="https://github.com/BL4KCY/cub3d">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/cub3dm.png)</a>
-<a href="https://github.com/BL4KCY/WebServ">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/webserve.png)</a>
-<a href="https://github.com/BL4KCY/inception">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/inceptionm.png)</a>
-<a href="https://github.com/Aziz018/ft_transcendence">![42 Badge](https://github.com/BL4KCY/BL4KCY/blob/main/42_badges/ft_transcendencem.png)</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Mustapha%20Elfersioui&fontSize=48&fontColor=ffffff&fontAlignY=38" alt="Mustapha Elfersioui" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&lines=DevOps+%26+Back-end+Developer;Kubernetes+%C2%B7+Docker+%C2%B7+CI%2FCD;Prometheus+%C2%B7+Grafana+%C2%B7+ELK+Stack;Everything+in+Linux+is+a+file" alt="DevOps and Back-end Developer" />
+
+<a href="https://www.linkedin.com/in/mustaphaelfersioui/"><img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://github.com/BL4KCY?tab=followers"><img src="https://img.shields.io/github/followers/BL4KCY?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1a1b27&color=7aa2f7" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=BL4KCY&style=for-the-badge&color=bb9af7&label=Profile+views" alt="Profile views" />
 
 </div>
 
----
+## 👋 About me
 
-<h3 align="center">My Statistics:</h3>
-<p align="center">
-<table align="center">
-<tr border="none">
-<td width="50%" align="center">
+<table>
+<tr>
+<td width="55%" valign="middle">
 
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=BL4KCY&show_icons=true&theme=dark&count_private=true" />
-  <br></br>
-  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com?user=BL4KCY&theme=dark&border_radius=5&exclude_days=Fri" />
+- 🚀 I build **back-end services** and the **infrastructure** that runs them
+- 🎓 Software engineering student at **1337 (42 Network)**
+- 🔭 Currently building [**Muslim Room**](https://github.com/BL4KCY/muslim-room)
+- 🌱 Learning **Kubernetes, GitOps and CI/CD**
+- 💬 Ask me about **Docker, monitoring and microservices**
+- ⚡ Fun fact: **everything in Linux is a file**
+
 </td>
-<td width="50%" align="center">
-
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=BL4KCY&theme=dark&layout=donut"/>
-
-  </td>
+<td width="45%" align="center">
+<img src="img/devman.gif" width="330" alt="Developer at work" />
+</td>
 </tr>
 </table>
 
----
+## 🌟 Featured projects
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="https://www.linkedin.com/in/mustapha-elfersioui-4a961b265/" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="Mustapha Elfersioui" height="50" width="50" /></a>
-<a href="https://stackoverflow.com/users/21909651/bl4kcy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="bl4kcy" height="50" width="50" /></a>
-<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="None" height="50" width="50" /></a>
-<a href="" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Instagram.svg" alt="None" height="50" width="50" /></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🌙 [Muslim Room](https://github.com/BL4KCY/muslim-room)
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Bootstrap.svg" alt="bootstrap" width="50" height="50"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/C.svg" alt="c" width="50" height="50"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg" alt="cplusplus" width="50" height="50"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CSS.svg" alt="css3" width="50" height="50"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Git.svg" alt="git" width="50" height="50"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/HTML.svg" alt="html5" width="50" height="50"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Java-Light.svg" alt="java" width="50" height="50"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/JavaScript.svg" alt="javascript" width="50" height="50"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://github.com/Scar1109/skill-icons/blob/Scar1109/icons/microsoftSQL.svg" alt="mssql" width="50" height="50"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/MySQL-Light.svg" alt="mysql" width="50" height="50"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://github.com/Scar1109/skill-icons/blob/Scar1109/icons/Photoshop.svg" alt="photoshop" width="50" height="50"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://github.com/Scar1109/skill-icons/blob/Scar1109/icons/PHP-Light.svg" alt="php" width="50" height="50"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/Scar1109/skill-icons/blob/Scar1109/icons/TailwindCSS-Light.svg" alt="tailwind" width="50" height="50"/> </a> </p>
+Listen to the Quran together: live rooms where people vote for the next recitation, plus shared playlists. Android app, website and API.
 
----
+<img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,react,ts,postgres,redis,docker" height="32" alt="Python, FastAPI, Next.js, React, TypeScript, PostgreSQL, Redis, Docker" />
 
-<h3 align="center">Support:</h3>
-<p align="center"><a href="https://www.buymeacoffee.com/bl4kcy"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="bl4kcy" /></a></p>
+</td>
+<td width="50%" valign="top">
+
+### 🏓 [ft_transcendence](https://github.com/Aziz018/ft_transcendence)
+
+Real-time multiplayer Pong with chat and 2FA, built by a team of five. I was **project manager and DevOps**: infrastructure, Docker and monitoring.
+
+<img src="https://skillicons.dev/icons?i=ts,react,vite,prisma,docker,grafana" height="32" alt="TypeScript, React, Vite, Prisma, Docker, Grafana" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Monitoring
+
+- [**ELK-Stack**](https://github.com/BL4KCY/ELK-Stack): log pipeline with Filebeat, SSL setup, index lifecycle policies and ready-made dashboards
+- [**PrometheusGrafana**](https://github.com/BL4KCY/PrometheusGrafana): metrics, alert rules, Alertmanager and provisioned dashboards
+
+<img src="https://skillicons.dev/icons?i=elasticsearch,prometheus,grafana,nginx,docker,bash" height="32" alt="Elasticsearch, Prometheus, Grafana, Nginx, Docker, Bash" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🏗️ Infrastructure
+
+- [**Inception**](https://github.com/BL4KCY/inception): multi-service Docker Compose stack, with each service built from its own Dockerfile
+- [**IoT**](https://github.com/BL4KCY/IoT): introduction to Kubernetes on Vagrant machines
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,redis,bash,linux" height="32" alt="Docker, Kubernetes, Redis, Bash, Linux" />
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Skills
+
+<div align="center">
+
+| Area | Tools |
+|:---|:---|
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,prometheus,grafana,elasticsearch,nginx,githubactions,linux,git" alt="Docker, Kubernetes, Prometheus, Grafana, Elasticsearch, Nginx, GitHub Actions, Linux, Git" /> |
+| **Back-end** | <img src="https://skillicons.dev/icons?i=python,fastapi,ts,nodejs,postgres,redis" alt="Python, FastAPI, TypeScript, Node.js, PostgreSQL, Redis" /> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,html,css" alt="React, Next.js, Tailwind CSS, JavaScript, HTML, CSS" /> |
+| **Systems** | <img src="https://skillicons.dev/icons?i=c,cpp,bash" alt="C, C++, Bash" /> |
+
+</div>
+
+## 📈 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=BL4KCY&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BL4KCY&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=BL4KCY&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BL4KCY&theme=tokyonight" alt="Contributions over the last year" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BL4KCY/BL4KCY/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/BL4KCY/BL4KCY/output/snake.svg" alt="Snake eating my contribution graph" />
+</picture>
+
+</div>
+
+## 🎓 42 School projects
+
+<details>
+<summary><b>Show all 15 common core projects</b></summary>
+<br>
+<div align="center">
+
+<a href="https://github.com/BL4KCY/libft"><img src="42_badges/libftn.png" alt="libft" /></a>
+<img src="42_badges/ft_printfe.png" alt="ft_printf" />
+<img src="42_badges/get_next_linem.png" alt="get_next_line" />
+<img src="42_badges/born2berootn.png" alt="born2beroot" />
+<a href="https://github.com/BL4KCY/push_swap"><img src="42_badges/push_swapm.png" alt="push_swap" /></a>
+<img src="42_badges/pipexe.png" alt="pipex" />
+<a href="https://github.com/BL4KCY/so_long"><img src="42_badges/so_longm.png" alt="so_long" /></a>
+<a href="https://github.com/BL4KCY/philosophers"><img src="42_badges/philosopherse.png" alt="philosophers" /></a>
+<a href="https://github.com/BL4KCY/minishell"><img src="42_badges/minishelln.png" alt="minishell" /></a>
+<a href="https://github.com/BL4KCY/Net_Practice"><img src="42_badges/netpracticem.png" alt="NetPractice" /></a>
+<a href="https://github.com/BL4KCY/cub3d"><img src="42_badges/cub3dm.png" alt="cub3d" /></a>
+<a href="https://github.com/BL4KCY/Cplusplus_Modules"><img src="42_badges/cppm.png" alt="C++ modules" /></a>
+<a href="https://github.com/BL4KCY/WebServ"><img src="42_badges/webserve.png" alt="webserv" /></a>
+<a href="https://github.com/BL4KCY/inception"><img src="42_badges/inceptionm.png" alt="inception" /></a>
+<a href="https://github.com/Aziz018/ft_transcendence"><img src="42_badges/ft_transcendencem.png" alt="ft_transcendence" /></a>
+
+</div>
+</details>
+
+## 🤝 Connect with me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mustaphaelfersioui/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>
+<a href="https://stackoverflow.com/users/21909651/bl4kcy"><img src="https://skillicons.dev/icons?i=stackoverflow" height="48" alt="Stack Overflow" /></a>
+<a href="https://www.buymeacoffee.com/bl4kcy"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="48" alt="Buy Me a Coffee" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=110&section=footer" alt="" />
+
+</div>
